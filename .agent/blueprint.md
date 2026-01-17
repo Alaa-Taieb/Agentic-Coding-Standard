@@ -1,4 +1,4 @@
-# Project Blueprint
+# Project Blueprint [agentic-std test]
 
 ## Vision
 <!-- concisely describe the high-level purpose and ultimate goal of this project -->
